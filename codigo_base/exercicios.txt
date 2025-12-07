@@ -1,0 +1,7 @@
+1;1;Esteira;0;1;0
+1;2;Esteirinha;300;0;0
+1;3;Corridinha;20;12;0
+1;4;Corridas;40;20;0
+1;5;Esteirona;90;50;0
+2;6;Supino;50;6;2;30;0
+1;7;Bicicleta;60;30;1

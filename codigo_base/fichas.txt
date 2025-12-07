@@ -1,0 +1,4 @@
+1;Fichinha;2;1;1;
+2;Corredora;1;5;
+3;Pesor;1;6;
+4;Bike;1;7;
